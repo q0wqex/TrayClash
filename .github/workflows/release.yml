@@ -40,7 +40,7 @@ jobs:
 
       - name: Download MIBoard dashboard
         run: |
-          curl -L -o assets/bin/miboard.zip https://github.com/blagodaren/miboard/releases/download/v0.1.5/dist.zip
+          curl -L -o assets/bin/miboard.zip https://github.com/blagodaren/miboard/releases/download/v0.2.2/dist.zip
 
       - name: Install dependencies
         run: go mod download
@@ -69,12 +69,12 @@ jobs:
             | | |
             |---|---|
             | Mihomo (Prizrak-Core) | [`v1.19.34-r4`](https://github.com/legiz-ru/Prizrak-Core/releases/tag/v1.19.34-r4) ([`legiz-ru/Prizrak-Core`](https://github.com/legiz-ru/Prizrak-Core)) |
-            | Dashboard | [`MIBoard v0.1.5`](https://github.com/blagodaren/miboard) ([`blagodaren/miboard`](https://github.com/blagodaren/miboard)) |
+            | Dashboard | [`MIBoard v0.2.2`](https://github.com/blagodaren/miboard) ([`blagodaren/miboard`](https://github.com/blagodaren/miboard)) |
             | Wintun | `0.14.1` (x86) |
             | Platform | Windows 7+ (`windows/386`, Go 1.20) |
 
             ### Что нового
 
-            * **Обновление ядра**: переход на `v1.19.34-r4` (Prizrak-Core).
+            * **Обновление веб-панели**: переход на `MIBoard v0.2.2`.
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
